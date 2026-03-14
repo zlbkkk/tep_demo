@@ -1,0 +1,7 @@
+--output-dir: dist
+--include-package: tool.business,services,utils  # 包含模块
+--include-data-file: resource=resource,tool\\business\\params_ref.yaml=tool\\business  # 打包配置文件
+--windows-icon-from-ico: exe.ico
+--enable-plugin: upx  # 使用 UPX 压缩
+--lto: "yes"           # 链接时优化
+--output-filename: make_data2.exe

@@ -1,0 +1,425 @@
+{
+	"formItems": [
+		{
+			"url": "/cust-web/custInfo/checkCustInfoBeforeSave",
+			"formKey": "f0giqmq1",
+			"method": "post",
+			"data": {
+				"custCompanyInfoDO": {
+					"name": "cust_name",
+					"custShortName": null,
+					"custEnglishName": "lydetianmaceshigongying444",
+					"bizCustType": null,
+					"custFormerName": null,
+					"certificationNo": "cust_cert_no",
+					"establishmentTime": "2024-12-19",
+					"timePermanent": {
+						"status": "NO",
+						"start": "2024-12-19",
+						"end": "2050-12-18"
+					},
+					"industryInvolved": null,
+					"registeredAddress": "天津市成县沙市刘路c座635648",
+					"registProvinceCity": {
+						"province": "440000",
+						"provinceName": "广东",
+						"city": "440100",
+						"cityName": "广州市"
+					},
+					"custEnglishShortName": "",
+					"abroadCust": null,
+					"outsideOrg": null,
+					"businessStatus": null,
+					"relateCompanyId": null,
+					"registProvinceCityEnglish": "guangdong",
+					"headCompany": "Y",
+					"registCityEnglish": "guangzhoushi",
+					"financeOrgFlag": null,
+					"relateCompanyName": null,
+					"legalName": "陈彬",
+					"legalPhone": "18902356122",
+					"legalCertificationNo": "632600195010143609",
+					"legalCertificationType": "CRET_ID",
+					"legalEmail": null,
+					"legalTimePermanent": {
+						"status": "YES",
+						"start": "1900-01-01",
+						"end": "9999-12-31"
+					},
+					"legalNameEnglish": "chen",
+					"legalBirthDate": "1950-10-14",
+					"legalNameEnglishEnd": "bin",
+					"custCompanyType": [
+						"SUPPLIER"
+					],
+					"needRegisterCa": "Y",
+					"identifyStyle": "SIMPLE",
+					"ext": "{\"isChange\": \"undefined\", \"alterMode\": \"undefined\", \"custCompanyType\": \"undefined\", \"alterTypes\": \"undefined\"}"
+				},
+				"custPersonInfoDO": {
+					"id": "author_id",
+					"name": "author_name",
+					"phone": "author_phone",
+					"certificationNo": "author_card_no",
+					"certificationExpire": {
+						"status": "YES",
+						"start": "1900-01-01",
+						"end": "9999-12-31"
+					},
+					"certificationType": "CRET_ID",
+					"email": "author_email",
+					"custCompanyId": "cust_id",
+					"userType": "accountAdmin",
+					"enName": "chen",
+					"birthDate": "1950-10-14",
+					"enNameEnd": "bin",
+					"companyType": "SUPPLIER",
+					"operator": "客户经理",
+					"operatorId": "1176442320852168705",
+					"operatorRealname": "客户经理",
+					"idEncrypt": null,
+					"custCompanyIdEncrypt": null
+				},
+				"custProjectRelDO": {
+					"remark": "ACFLOW",
+					"projectId": "6878640751441498112",
+					"tenantCode": "tianma.beehive-scf.qhhrly.cn",
+					"productId": "1830801363474206721",
+					"showFlag": "Y"
+				}
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f09rh8mk"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f0ai5m3c"
+			},
+			"type": "HTTP",
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_agw_cert/saveOrUpdate",
+			"method": "post",
+			"formKey": "f2jj8qhk",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f063ef81"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3hhju8q"
+			},
+			"data": {
+				"custCompanyType": [
+					"SUPPLIER"
+				],
+				"needRegisterCa": "Y",
+				"identifyStyle": "SIMPLE",
+				"ext": "{\"isChange\": \"undefined\", \"alterMode\": \"undefined\", \"custCompanyType\": \"undefined\", \"alterTypes\": \"undefined\"}"
+			},
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_project_rel_cust_company_info/cust_project_rel/view/cust_project_rel_select/saveOrUpdate",
+			"method": "post",
+			"formKey": "f0a0hrdu",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f28let00"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f2frgrlh"
+			},
+			"data": {
+				"remark": "ACFLOW",
+				"projectId": "6878640751441498112",
+				"tenantCode": "tianma.beehive-scf.qhhrly.cn",
+				"productId": "1830801363474206721",
+				"showFlag": "Y"
+			},
+			"scope": "cust_project_rel"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_agw_add_company/saveOrUpdate",
+			"method": "post",
+			"formKey": "f3kvg602",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f1b1ktrq"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f1i6o8mn"
+			},
+			"data": {
+				"name": "cust_name",
+				"custShortName": null,
+				"custEnglishName": "lydetianmaceshigongying444",
+				"bizCustType": null,
+				"custFormerName": null,
+				"certificationNo": "cust_cert_no",
+				"establishmentTime": "2024-12-19",
+				"timePermanent": {
+					"status": "NO",
+					"start": "2024-12-19",
+					"end": "2050-12-18"
+				},
+				"industryInvolved": null,
+				"registeredAddress": "天津市成县沙市刘路c座635648",
+				"registProvinceCity": {
+					"province": "440000",
+					"provinceName": "广东",
+					"city": "440100",
+					"cityName": "广州市"
+				},
+				"custEnglishShortName": "",
+				"abroadCust": null,
+				"outsideOrg": null,
+				"businessStatus": null,
+				"relateCompanyId": null,
+				"registProvinceCityEnglish": "guangdong",
+				"headCompany": "Y",
+				"registCityEnglish": "guangzhoushi",
+				"financeOrgFlag": null,
+				"relateCompanyName": null
+			},
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_agw_add_legal/saveOrUpdate",
+			"method": "post",
+			"formKey": "f3nj45vi",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f0htcnlb"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3pjfs9j"
+			},
+			"data": {
+				"legalName": "陈彬",
+				"legalPhone": "18902356122",
+				"legalCertificationNo": "632600195010143609",
+				"legalCertificationType": "CRET_ID",
+				"legalEmail": null,
+				"legalTimePermanent": {
+					"status": "YES",
+					"start": "1900-01-01",
+					"end": "9999-12-31"
+				},
+				"legalNameEnglish": "chen",
+				"legalBirthDate": "1950-10-14",
+				"legalNameEnglishEnd": "bin"
+			},
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_company_info/cust_account_info/view/cust_account_info_edit_account_city/saveOrUpdate",
+			"method": "post",
+			"formKey": "f3teg6lo",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f01g6624"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3ldrj6u"
+			},
+			"data": {
+				"accountNo": "987654323242342",
+				"defaultAccountFlag": "1",
+				"accountType": null,
+				"accountName": "cust_name",
+				"bankNo": "103304362112",
+				"bankBranchName": "中国农业银行溧阳市东大街分理处",
+				"bankCodeName": "中国农业银行",
+				"bankCode": "103",
+				"bankCityCode": "320400",
+				"bankCityName": "常州市",
+				"bankProvinceCode": "320000",
+				"bankProvinceName": "江苏省"
+			},
+			"scope": "cust_account_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_company_info/cust_person_info/view/cust_person_info_custadd_op/saveOrUpdate",
+			"method": "post",
+			"formKey": "f3a36930",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f0kotmo6"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f2rm2f45"
+			},
+			"data": {
+				"id": "author_id",
+				"name": "author_name",
+				"phone": "author_phone",
+				"certificationNo": "author_card_no",
+				"certificationExpire": {
+					"status": "YES",
+					"start": "1900-01-01",
+					"end": "9999-12-31"
+				},
+				"certificationType": "CRET_ID",
+				"email": "author_email",
+				"custCompanyId": "cust_id",
+				"userType": "accountAdmin",
+				"enName": "chen",
+				"birthDate": "1950-10-14",
+				"enNameEnd": "bin",
+				"companyType": "SUPPLIER",
+				"operator": "客户经理",
+				"operatorId": "1176442320852168705",
+				"operatorRealname": "客户经理",
+				"idEncrypt": null,
+				"custCompanyIdEncrypt": null
+			},
+			"scope": "cust_person_info"
+		},
+		{
+			"url": "/cust-web/custInfo/addRoleInfo",
+			"formKey": "f2jj8qhk",
+			"method": "post",
+			"data": {
+				"custCompanyType": [
+					"SUPPLIER"
+				],
+				"needRegisterCa": "Y",
+				"identifyStyle": "SIMPLE",
+				"ext": "{\"isChange\": \"undefined\", \"alterMode\": \"undefined\", \"custCompanyType\": \"undefined\", \"alterTypes\": \"undefined\"}"
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f15s1gm8"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f1t9t1eu"
+			},
+			"type": "HTTP",
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_supplement_word_editform/saveOrUpdate",
+			"method": "post",
+			"formKey": "f0a98s5o",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f0uqk9hj"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f24qcf4a"
+			},
+			"data": {
+				"coreBoscCompanyId": null,
+				"xibFactorContractNo": null,
+				"companySize": null,
+				"billingType": null,
+				"cashContractNo": null,
+				"zybankCashContractAmt": null,
+				"lybankCashContractNo": null,
+				"compositeField": null,
+				"financeOrgCode": null,
+				"bankBranch": null
+			},
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/cust-web/custInfo/simpleSubmit",
+			"formKey": "f2jj8qhk",
+			"method": "post",
+			"data": {
+				"custCompanyType": [
+					"SUPPLIER"
+				],
+				"needRegisterCa": "Y",
+				"identifyStyle": "SIMPLE",
+				"ext": "{\"isChange\": \"undefined\", \"alterMode\": \"undefined\", \"custCompanyType\": \"undefined\", \"alterTypes\": \"undefined\"}"
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f02s2lh0"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f2oe4iku"
+			},
+			"type": "HTTP",
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/cust-web/custInfo/updateDbTenantCode",
+			"formKey": "f0a0hrdu",
+			"method": "post",
+			"data": {
+				"remark": "ACFLOW",
+				"projectId": "6878640751441498112",
+				"tenantCode": "tianma.beehive-scf.qhhrly.cn",
+				"productId": "1830801363474206721",
+				"showFlag": "Y"
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f3u1qgfn"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f0mpe1n8"
+			},
+			"type": "HTTP",
+			"scope": "cust_project_rel"
+		}
+	],
+	"checksum": "ba20c3eb5c277fc97d4b14fdaa2ceee7",
+	"viewEventsMergeItems": false,
+	"transaction": true,
+	"context": {
+		"businessId": "cust_id",
+		"scope": "cust_company_info",
+		"operate": "edit",
+		"formKey": "f3ti2jgt",
+		"businessIdEncrypt": null
+	},
+	"workflowContext": {}
+}

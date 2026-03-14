@@ -1,0 +1,111 @@
+platFee: #平台服务费
+  freeze: #冻结
+    url: /platformfee-web/fee/transaction/freeze
+    method: post
+    body: {"businessNo": "6987980890", "data": {"bsnOrderType": "A", "busiSumry": "讯易链服务费-XYL-20250318145250519-1907359624313184257", "custId": 1901816452758278146, "orderAmt": 1.34, "orderNo": "1907359624313184253", "payOrderNo": "1907359838597980162", "platBsnOrderNo": "1907359624313184258", "serNo": "bee-bocomE2025040217095725429778", "txdSendTime": "2025-04-02T17:09:57.259", "txnCcy": "CNY", "txnDate": "2025-04-02"}, "platformCode": "pplatform", "productCode": "ACFLOW", "reqSn": "bee-bocomE2025042110261116542365"}
+  pay: #付款
+    url: /platformfee-web/fee/transaction/pay
+    method: post
+    body: {"businessNo": "6987980890", "data": {"bsnOrderType": "A", "bsnSumry": "讯易链服务费-XYL-20250318145250519-1904809644817440770", "custId": 1901816452758278146, "payOrderNo": "1907361129558614018", "platBsnOrderNo": "1907360881396424705", "serNo": "bee-bocomE2025040217150506921639", "txnDt": "2025-03-26", "txnInf": {"orderNo": "1907360881396424705", "ordrAmt": 0.26}, "txnSendTme": "2025-03-26T16:19:13.064", "txnType": "TXN_03"}, "dbTenantCode": "LN1", "paymentChannel": "bocom", "platformCode": "pplatform", "productCode": "ACFLOW", "reqSn": "bee-bocomE2025042110261116542365"}
+  refund: #退款
+    url: /platformfee-web/fee/refund/refund
+    method: post
+    body: {"businessNo": "6987980890", "data": {"bsnOrderType": "A", "busiSumry": "讯易链服务费-XYL-20250318145250519-1907359624313184257", "custId": 1901816452758278146, "orderNo": "1907359624313184253", "payOrderNo": "1907359838597980162", "platBsnOrderNo": "1907359624313184258", "serNo": "bee-bocomE2025040217095725429778", "txdSendTime": "2025-04-02T17:09:57.259", "txnCcy": "CNY", "txnDate": "2025-04-02"}, "dbTenantCode": "LN1", "paymentChannel": "bocom", "platformCode": "pplatform", "productCode": "ACFLOW", "reqSn": "bee-bocomE2025042110261116542365"}
+
+UploadFile: #文件上传服务
+  upload_media_file: #上传影像文件接口
+    url: /media-web/media/opera/do/uploadMediaFile
+    method: post
+    body: {"modelCode": '', "catgId": ''}
+MediaFileTree: #影像树
+  list_file_tree: #查询影像树文件信息
+    url: /media-web/media/opera/see/listMediaFileTree
+    method: POST
+    body: {"modelCode": "MA005", "busiKey": "1939618879678115841", "userBusiKey": null, "busiName": null, "associationKey": null, "busiKeyEncrypt": "18d73c1749cd8fbfaa680cbf6098c566009ac7fedd5c4116e9eb6e9779ea6fa6"}
+GetCityCode: #获取注册省市
+  query_province_code: #获取省代码
+    url: /address-web/address/queryProvince
+    method: get
+    body: #不需要传参
+  query_city_code: #查询城市代码
+    url: /address-web/address/queryByParentCode
+    method: POST
+    body: {"parentCode": ""}
+Bank: # 获取银行信息
+  get_bank_list: # 获取所有银行总行信息
+    url: /bank-web/bankHeadInfo/getBankHeadList
+    method: POST
+    body: {} #不需要传参
+  get_one_bank_info: # 获取某个支行信息
+    url: /bank-web/bankHeadInfo/getBankHeadList
+    method: POST
+    body: {"bankCode": "CMBC", "cityCode": "440000", "bankName": "中国民生银行"}
+
+OPS: #工作流服务相关接口信息
+#  get_my_unclaimed: #查询待领取列表
+#    url: /operation-platform-web/wkfl/workbench/listPage
+#    method: post
+#    body: {"asc": ["status"], "desc": ["createTime"], "current": 1, "size": 10, "queryCondition": {"appTypeList": ["common-corp-audit", "ams-common-corp-audit", "ams-online-corp-audit", "ets-online-corp-audit", "ets-payment-corp-audit", "common-corp-dispatch", "fac-online-corp-audit", "ets-online-corp-audit-v2", "ets-payment-corp-audit-v2", "fac-online-corp-audit-v2", "ams-common-corp-nodispather", "xwf-online-corp-audit", "wec-online-corp-audit", "wec-online-corp-nodispather", "xwf-upgrade-corp-audit", "hubeiliantou-corp-audit", "wec-bosc-corp-audit", "fac-upgrade-corp-audit"], "extData": {"ext1": "芜湖市昂歌信息科技有限公司auto"}, "taskDefKeyList": ["corp_operation_audit", "corp_risk_audit", "corp_operation_manual", "dispatch_audit"]}}
+  listPage: #查询待领取/待办列表
+    url: /operation-platform-web/wkfl/workbench/listPage
+    method: post
+    body: {"asc": ["status"], "desc": ["createTime"], "current": 1, "size": 10, "queryCondition": {"appTypeList": ["common-corp-audit", "ams-common-corp-audit", "ams-online-corp-audit", "ets-online-corp-audit", "ets-payment-corp-audit", "common-corp-dispatch", "fac-online-corp-audit", "ets-online-corp-audit-v2", "ets-payment-corp-audit-v2", "fac-online-corp-audit-v2", "ams-common-corp-nodispather", "xwf-online-corp-audit", "wec-online-corp-audit", "wec-online-corp-nodispather", "xwf-upgrade-corp-audit", "hubeiliantou-corp-audit", "wec-bosc-corp-audit", "fac-upgrade-corp-audit"], "extData": {"ext1": "芜湖市昂歌信息科技有限公司auto"}, "taskDefKeyList": ["corp_operation_audit", "corp_risk_audit", "corp_operation_manual", "dispatch_audit"]}}
+  claim_task: #领取任务
+    url: /operation-platform-web/wkfl/workbench/claim
+    method: post
+    body: {"taskId": ""}
+  unclaim_task: #退领任务
+    url: /operation-platform-web/wkfl/workbench/unclaim
+    method: post
+    body: {"taskId": ""}
+  getCompanyRelUser: #查询企业信息
+    url: /operation-platform-web/cust/custEnterprise/getCompanyRelUser
+    method: post
+    body: { "id": "" }
+  completeTask: #提交审批结果
+    url: /operation-platform-web/wkfl/workbench/completeTask
+    method: post
+    body: {"json": "", "auditState": "提交风控审核", "comment": "", "urls": "", "taskId": ""}
+  listTaskAuditStateByTaskId: #提交审批结果
+    url: /operation-platform-web/wkfl/selector/listTaskAuditStateByTaskId
+    method: post
+    body: {"taskId": "3870391"}
+  reOcrAndCheck: #提交审批结果
+    url: /operation-platform-web/verify/custAutoVerify/reOcrAndCheck
+    method: post
+    body: {"companyId": "1925886691482669057"}
+  getInfoCheck: #自动化核查-获取信息核查自动化核查结果
+    url: /operation-platform-web/verify/custAutoVerify/getInfoCheck
+    method: post
+    body: {"businessKey": "1925886691482669057", "isReVerifyFrom3rdServ": "N"}
+  getMediaCheckInfo: #自动化核查-获取影像件核查自动化核查结果
+    url: /operation-platform-web/verify/custAutoVerify/getMediaCheckInfo
+    method: post
+    body: {"businessKey": "1925886691482669057", "userBusinessKey": "1925886691533000706"}
+  updateAutoCheckInfo: #自动化核查-信息核查（需传businessKey）、影像核查-人工核验
+    url: /operation-platform-web/verify/custAutoCheck/updateAutoCheckInfo
+    method: post
+    body: {"id": "1926652435157880833", "manualCheckResult": "PASS", "manualCheckAdvice": "自动化测试人工核查通过"}
+
+
+CustAgw: #内管端录入建档资料
+  get_cust_info:  #查询企业信息
+    url: /cust-web/custCompanyInfo/page
+    method: post
+    body: {"current": 1, "size": 10, "queryCondition": {}}
+  submit_cust_info: #内管端录入建档资料信息后提交企业信息到下个节点
+    url: /metadata/bo/aggregate
+    method: post
+    body: {}
+  ocr: #ocr识别影像件
+    url: /form/ocrApi/ocr
+    method: post
+    body: {"filePath": "test/OPT_SYSTEM/2025/04/29/202504291337361117521.jpg", "type": "bizLicense"}
+  fomat_chinese_to_pinyin: #转化为拼音
+    url: /form/commonApi/formatChineseToPinyin
+    method: post
+    body: {"chinese": "广东"}
+  get_operation_list: #获取运营客服人员
+    url: /cust-web/custPerson/operationList
+    method: post
+    body: {} # 无需传参

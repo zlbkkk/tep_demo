@@ -1,0 +1,33 @@
+{
+	"formItems": [
+		{
+			"url": "/cust-web/custInfo/submitCust",
+			"formKey": "f3ti2jgt",
+			"method": "post",
+			"data": {},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f1ec2ncn"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f2vd7gmg"
+			},
+			"type": "HTTP",
+			"scope": "cust_company_info"
+		}
+	],
+	"checksum": "811a484135f9703858635fed6c71a7cc",
+	"viewEventsMergeItems": false,
+	"transaction": false,
+	"context": {
+		"businessId": "cust_id",
+		"scope": "cust_company_info",
+		"operate": "edit",
+		"formKey": "f3ti2jgt"
+	},
+	"workflowContext": {}
+}

@@ -1,0 +1,210 @@
+headers: #接口请求头部信息
+  #内管端请求头部信息
+  agw: {"Appcode": "e0d27824df0b4683844595e859b5f7fe", "appversion": "V1.28.0", "Clienttype": "AGW", "Projectcode": "75bd8802dd474f15b72b0fddb26b6fb7", "Tenantcode": "DEFAULT_TENANT_CODE"}
+  #客户端请求头部信息
+  sp: {"Appcode": "8b14698cb8ca4320b440689dd174b8f5", "Dbtenantcode": "beehive-scf.qhhrly.cn", "appversion": "V1.28.0", "Clienttype": "ACCOUNT_PRODUCT", "Projectcode": "75bd8802dd474f15b72b0fddb26b6fb7", "Tenantcode": "DEFAULT_TENANT_CODE"}
+dev:
+  domain:
+    agw: https://fbp-agw-dev.lianyirong.com.cn
+    ops: https://operation-platform.lianyirong.com.cn
+    sp: "https://beehive-scf.lianyirong.com.cn"
+    beehive: https://beehive-scf.lianyirong.com.cn
+    sso: https://sso-web.lianyirong.com.cn
+    face: https://lls-face-mp.lianyirong.com.cn
+    cloudpc: https://beehive-cloudpc.lianyirong.com.cn
+  mysql_engine_fbp:
+    host: mysql01.dev.lls.com
+    password: '123456'
+    port: 5440
+    username: root
+  mysql_engine_fee:
+    host: mysql01.dev.lls.com
+    password: '123456'
+    port: 5480
+    username: root
+  mysql_engine_sys:
+    host: dev-mysql.lls.com
+    password: '123456'
+    port: 3330
+    username: root
+  mysql_engine_xyl:
+    host: dev-mysql01.lls.com
+    password: '123456'
+    port: 3450
+    username: root
+  mysql_engine_ops:
+    host: dev-mysql.lls.com
+    password: '123456'
+    port: 3550
+    username: root
+dev2:
+  domain:
+    agw: https://fbp-agw-dev2.lianyirong.com.cn
+    ops: https://operation-platform.lianyirong.com.cn
+    sp: "https://beehive-scf.lianyirong.com.cn"
+    beehive: https://beehive-scf.lianyirong.com.cn
+    sso: https://sso-web.lianyirong.com.cn
+    face: https://lls-face-mp.lianyirong.com.cn
+    cloudpc: https://beehive-cloudpc.lianyirong.com.cn
+
+  mysql_engine_fbp:
+    host: mysql01.dev.lls.com
+    password: '123456'
+    port: 5440
+    username: root
+  mysql_engine_fee:
+    host: mysql01.dev.lls.com
+    password: '123456'
+    port: 5480
+    username: root
+  mysql_engine_sys:
+    host: dev-mysql.lls.com
+    password: '123456'
+    port: 3330
+    username: root
+  mysql_engine_xyl:
+    host: dev-mysql01.lls.com
+    password: '123456'
+    port: 3450
+    username: root
+  mysql_engine_ops:
+    host: dev-mysql.lls.com
+    password: '123456'
+    port: 3550
+    username: root
+qa:
+  domain:
+    agw: https://fbp-agw-qa.qhhrly.cn
+    ops: https://operation-platform.qhhrly.cn
+    sp: "https://beehive-scf.qhhrly.cn"
+    beehive: https://beehive-scf.qhhrly.cn
+    sso: https://sso-web.qhhrly.cn
+    face: https://lls-face-mp.qhhrly.cn
+    cloudpc: https://beehive-cloudpc.qhhrly.cn
+  mysql_engine_fbp:
+    host: mysql01.qa.lls.com
+    password: '123456'
+    port: 5440
+    username: root
+  mysql_engine_fee:
+    host: mysql01.qa.lls.com
+    password: '123456'
+    port: 5440
+    username: root
+  mysql_engine_sys:
+    host: qa-mysql.lls.com
+    password: '123456'
+    port: 3330
+    username: root
+  mysql_engine_xyl:
+    host: qa-mysql01.lls.com
+    password: '123456'
+    port: 3450
+    username: root
+  mysql_engine_ops:
+    host: qa-mysql.lls.com
+    password: '123456'
+    port: 3550
+    username: root
+qa2:
+  domain:
+    agw: https://fbp-agw-qa2.qhhrly.cn
+    ops: https://operation-platform.qhhrly.cn
+    sp: "https://fbp-sp-tp-ln1-qa2.qhhrly.cn"
+    beehive: https://beehive-scf.qhhrly.cn
+    sso: https://sso-web.qhhrly.cn
+    face: https://lls-face-mp.qhhrly.cn
+    cloudpc: https://beehive-cloudpc.qhhrly.cn
+  mysql_engine_fbp:
+    host: mysql01.qa.lls.com
+    password: '123456'
+    port: 5440
+    username: root
+  mysql_engine_fee:
+    host: mysql01.qa.lls.com
+    password: '123456'
+    port: 5480
+    username: root
+  mysql_engine_sys:
+    host: qa-mysql.lls.com
+    password: '123456'
+    port: 3330
+    username: root
+  mysql_engine_xyl:
+    host: qa-mysql01.lls.com
+    password: '123456'
+    port: 3450
+    username: root
+  mysql_engine_ops:
+    host: qa-mysql.lls.com
+    password: '123456'
+    port: 3550
+    username: root
+qa-yace:
+  domain:
+    agw: https://fbp-agw-qa2.qhhrly.cn
+    ops: https://operation-platform.qhhrly.cn
+    sp: "https://beehive-scf.qhhrly.cn"
+    beehive: https://beehive-scf.qhhrly.cn
+    sso: https://sso-web.qhhrly.cn
+    face: https://lls-face-mp.qhhrly.cn
+    cloudpc: https://beehive-cloudpc.qhhrly.cn
+  mysql_engine_fbp:
+    host: 172.16.111.194
+    password: '123456'
+    port: 23306
+    username: root
+  mysql_engine_fee:
+    host: mysql01.qa.lls.com
+    password: '123456'
+    port: 5480
+    username: root
+  mysql_engine_sys:
+    host: qa-mysql.lls.com
+    password: '123456'
+    port: 3330
+    username: root
+  mysql_engine_xyl:
+    host: qa-mysql01.lls.com
+    password: '123456'
+    port: 3450
+    username: root
+  mysql_engine_ops:
+    host: qa-mysql.lls.com
+    password: '123456'
+    port: 3550
+    username: root
+uat:
+  domain:
+    agw: https://fbp-agw.hrlyit.com
+    ops: https://operation-platform.hrlyit.com
+    sp: "https://hylg.beehive-scf.hrlyit.com"
+    beehive: https://beehive-scf.hrlyit.com
+    sso: https://sso-web.hrlyit.com
+    face: https://lls-face-mp.hrlyit.com
+    cloudpc: https://beehive-cloudpc.hrlyit.com
+  mysql_engine_fbp:
+    host: mysql01.uat.lls.com
+    password: '123456'
+    port: 5480
+    username: root
+  mysql_engine_fee:
+    host: mysql01.uat.lls.com
+    password: '123456'
+    port: 5480
+    username: root
+  mysql_engine_sys:
+    host: uat-mysql.lls.com
+    password: '123456'
+    port: 3330
+    username: root
+  mysql_engine_xyl:
+    host: uat-mysql01.lls.com
+    password: '123456'
+    port: 3450
+    username: root
+  mysql_engine_ops:
+    host: uat-mysql.lls.com
+    password: '123456'
+    port: 3550
+    username: root

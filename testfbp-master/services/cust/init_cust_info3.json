@@ -1,0 +1,43 @@
+{
+	"formItems": [
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_company_info/cust_account_info/view/cust_account_info_edit_account/saveOrUpdate",
+			"method": "post",
+			"formKey": "f2lj5k0q",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f13kiefk"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f0hivcif"
+			},
+			"data": {
+				"accountNo": "98765432214141",
+				"accountName": "cust_name",
+				"bankNo": "103224031227",
+				"bankBranchName": "中国农业银行抚顺新城路分理处",
+				"bankCodeName": "中国农业银行",
+				"bankCode": "103",
+				"bankCityCode": "210400",
+				"bankCityName": "抚顺市",
+				"bankProvinceCode": "210000",
+				"bankProvinceName": "辽宁省"
+			},
+			"scope": "cust_account_info"
+		}
+	],
+	"checksum": "bf3afdbfe6bb19e86492685c56f1fdd6",
+	"viewEventsMergeItems": false,
+	"transaction": false,
+	"context": {
+		"businessId": "cust_id",
+		"scope": "cust_company_info",
+		"operate": "edit",
+		"formKey": "f3ti2jgt"
+	},
+	"workflowContext": {}
+}

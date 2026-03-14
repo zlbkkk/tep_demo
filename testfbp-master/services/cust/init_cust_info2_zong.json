@@ -1,0 +1,43 @@
+{
+	"formItems": [
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_supplement_word_editform/saveOrUpdate",
+			"method": "post",
+			"formKey": "f0c3p7bn",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f173muko"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f17tfcah"
+			},
+			"data": {
+				"id": "cust_id",
+				"code": "10f6136908dd4f70b69e9c02abad9120",
+				"coreBoscCompanyId": null,
+				"xibFactorContractNo": null,
+				"companySize": null,
+				"billingType": null,
+				"cashContractNo": null,
+				"zybankCashContractAmt": null,
+				"lybankCashContractNo": null,
+				"compositeField": null
+			},
+			"scope": "cust_company_info"
+		}
+	],
+	"checksum": "5f434751baac044ddec979ae7dd2d42f",
+	"viewEventsMergeItems": false,
+	"transaction": false,
+	"context": {
+		"businessId": "cust_id",
+		"scope": "cust_company_info",
+		"operate": "edit",
+		"formKey": "f3ti2jgt"
+	},
+	"workflowContext": {}
+}

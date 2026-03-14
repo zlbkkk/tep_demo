@@ -1,0 +1,115 @@
+{
+	"formItems": [
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_head_company_info_cust_company_info/cust_head_company_info/view/cust_head_company_info_agw_add/saveOrUpdate",
+			"method": "post",
+			"formKey": "f2liogm0",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f3vdc99v"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f21vppvb"
+			},
+			"data": {
+				"id": "head_cust_id",
+				"name": "head_company_name",
+				"custShortName": "总公司简称",
+				"custEnglishName": "zaoshuzonggongsigongying",
+				"custEnglishShortName": "zonggongsijiancheng",
+				"certificationNo": "904734022681102277",
+				"timePermanent": {
+					"status": "NO",
+					"start": "2024-12-19",
+					"end": "2050-12-18"
+				},
+				"establishmentTime": "2024-12-19",
+				"registProvinceCity": {
+					"province": "440000",
+					"provinceName": "广东",
+					"city": "440300",
+					"cityName": "深圳市"
+				},
+				"registProvinceCityEnglish": "guangdong",
+				"registeredAddress": "四川省杨县清河王路j座133174",
+				"registProvinceCityEnglishEnd": "shenzhenshi"
+			},
+			"scope": "cust_head_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_head_company_info_cust_company_info/cust_head_company_info/view/cust_head_company_info_agw_add_legal/saveOrUpdate",
+			"method": "post",
+			"formKey": "f2qrbtri",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f39na09b"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f28qpri3"
+			},
+			"data": {
+				"id": "head_cust_id",
+				"legalName": "管然",
+				"legalPhone": "18979621313",
+				"legalCertificationNo": "267620196404190649",
+				"legalCertificationType": "CRET_ID",
+				"legalTimePermanent": {
+					"status": "NO",
+					"start": "2024-10-10",
+					"end": "2094-10-10"
+				},
+				"legalEnglishFirstName": "guan",
+				"legalEnglishSecName": "ran",
+				"legalBirthDate": "1964-04-19"
+			},
+			"scope": "cust_head_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_supplement_word_editform/saveOrUpdate",
+			"method": "post",
+			"formKey": "f0c3p7bn",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f0t4tnv5"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f1lkmffk"
+			},
+			"data": {
+				"id": "cust_id",
+				"code": "10f6136908dd4f70b69e9c02abad9120",
+				"coreBoscCompanyId": null,
+				"xibFactorContractNo": null,
+				"companySize": null,
+				"billingType": null,
+				"cashContractNo": null,
+				"zybankCashContractAmt": null,
+				"lybankCashContractNo": null,
+				"compositeField": null
+			},
+			"scope": "cust_company_info"
+		}
+	],
+	"checksum": "441fa66004cc2f20802887daf00862b6",
+	"viewEventsMergeItems": false,
+	"transaction": true,
+	"context": {
+		"businessId": "cust_id",
+		"scope": "cust_company_info",
+		"operate": "edit",
+		"formKey": "f3ti2jgt"
+	},
+	"workflowContext": {}
+}

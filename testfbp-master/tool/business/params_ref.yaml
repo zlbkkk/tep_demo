@@ -1,0 +1,94 @@
+# 造数工具excle表格中涉及的中英文映射关系
+全局配置:
+  key:
+    "*环境": env
+    "*业务类型": businessType
+    "*产融内管登录账号": agw_login_name
+    "*产融内管登录密码": agw_login_pwd
+  value:
+    dev: dev
+    qa: qa
+    qa2: qa2
+    uat: uat
+生成证件照:
+  key:
+    "*是否生成身份证": isGenIDCardLicense
+    身份证姓名: authorName
+    身份证号码: authorNum
+    "*是否生成营业执照": isGenBsinessLicense
+    企业名称: custName
+    统一社会信用代码: socialCreditCode
+  value:
+    是: "yes"
+    否: "no"
+交e保服务费交易造数:
+  key:
+    "*供应商企业名称": supCustName
+    "*供应商被授权人手机号": supPhone
+    "*登录密码": password
+    "*项目名称": projectName
+    "*交易类型": txtType
+    交易金额: amount
+  value:
+    冻结: "freeze"
+    付款: "pay"
+    退款: "refund"
+企业建档:
+  key:
+    "*企业角色": companyTypes
+    企业名称: custName
+    是否用企业名称作为前缀: isUsedCustNameAsprefix
+    统一社会信用代码: certificationNo
+    是否外部机构: outsideOrg
+    是否境外: abroadCust
+    金融机构身份标识: financeOrgName
+    "*认证方式": buildType
+    "*开通电子签章": needRegisterCa
+    "租户名称": dbTenantName
+    "开通产品": productName
+    "*关联项目": projectName
+    "*是否总公司": isHeadCompany
+    "*企业认证状态": custStatus
+    法人姓名: legal_name
+    法人证件类型: legalCertificationType
+    法人证件号码: legal_card_no
+    法人手机号: legal_phone
+    法人邮箱: legal_email
+    被授权人姓名: author_name
+    被授权人证件类型: authorCertificationType
+    被授权人手机号: author_phone
+    被授权人登录密码: authorPassWord
+    被授权人证件号码: author_card_no
+    被授权人邮箱: author_email
+    运营人员: operator
+  value:
+    核心企业: ["CORE"]
+    供应商: ["SUPPLIER"]
+    金融机构: ["FINANCE"]
+    核心企业管理机构: ["CORE_MANAGER"]
+    经销商: ["DEALER"]
+    项目公司: ["PROJECT_COMPANY"]
+    是: "Y"
+    否: "N"
+#    国内信用证: BEECREDIT
+#    融易单: ACFLOW
+#    应收易融: ORDER
+#    票据易融: VOUCHER
+#    保理易融: RVSFACTOR_PC
+#    存货易融: STORAGE
+    线上: ON_LINE
+    线下: OFF_LINE
+    二代居民身份证: CRET_ID
+    台胞证: CERT_TAIWAN
+    港澳通行证: CERT_HK_AND_MACAU_PASS
+    外国人永久居留证: CERT_GREEN_CARD
+    护照: CERT_PASSPORT
+    认证成功: {"status":"BUILD_SUCCESS","display_name":"认证成功"}
+    初始化: {"status":"INIT","display_name":"初始化"}
+    待客户确认: {"status":"CUST_CONFIRM_AWAIT","display_name":"待客户确认"}
+    待客户认证: {"status":"AWAIT_CUST_CONFIRM","display_name":"待客户认证"}
+    认证失败: {"status":"BUILD_FAIL","display_name":"认证失败"}
+    审批中: {"status":"CUST_BUILDING","display_name":"审批中"}
+
+
+

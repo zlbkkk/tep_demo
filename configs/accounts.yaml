@@ -1,0 +1,41 @@
+# 账号配置文件
+# 支持多个环境、多个账号
+
+# 内管端账号
+agw:
+  default:
+    dbtenantName: '联易融自营租户'
+    username: 'admin'
+    password: 'password123'
+  
+  admin2:
+    dbtenantName: '联易融自营租户'
+    username: 'admin2'
+    password: 'password456'
+
+# 客户端账号
+pc:
+  user1:
+    dbtenantName: '联易融自营租户'
+    username: '18680674921'
+    password: '1'
+  
+  user2:
+    dbtenantName: '联易融自营租户'
+    username: '13900139000'
+    password: 'pass456'
+  
+  user3:
+    dbtenantName: '测试租户'
+    username: '13700137000'
+    password: 'pass789'
+
+# 环境配置
+env:
+  test:
+    domain1: 'https://beehive-scf-test.qhhrly.cn'
+    domain2: 'https://beehive-scf1-test.qhhrly.cn'
+  
+  prod:
+    domain1: 'https://beehive-scf.qhhrly.cn'
+    domain2: 'https://beehive-scf1.qhhrly.cn'

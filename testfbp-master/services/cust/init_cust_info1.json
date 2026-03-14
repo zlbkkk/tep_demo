@@ -1,0 +1,377 @@
+{
+"formItems": [
+		{
+			"url": "/cust-web/custInfo/checkCustInfoBeforeSave",
+			"formKey": "f0k9a88h",
+			"method": "post",
+			"data": {
+				"custCompanyInfoDO": {
+					"custCompanyType": [
+						"SUPPLIER"
+					],
+					"needRegisterCa": "Y",
+					"identifyStyle": "INVITE_AGW",
+					"ext": null,
+					"name": "cust_name",
+					"custShortName": "造数供应",
+					"custEnglishName": "chanrongzaoshushengchengdeqiye20250429100834",
+					"bizCustType": "国有企业",
+					"custFormerName": null,
+					"certificationNo": "cust_cert_no",
+					"establishmentTime": "2024-12-19",
+					"timePermanent": {
+						"status": "NO",
+						"start": "2024-12-19",
+						"end": "2050-12-18"
+					},
+					"industryInvolved": "D0000",
+					"registeredAddress": "云南省丹市牧野太原街Y座637794",
+					"registProvinceCity": {
+						"province": "440000",
+						"provinceName": "广东",
+						"city": "440300",
+						"cityName": "深圳市"
+					},
+					"custEnglishShortName": "zaoshugongying",
+					"abroadCust": null,
+					"outsideOrg": null,
+					"businessStatus": "01",
+					"relateCompanyId": null,
+
+					"registProvinceCityEnglish": "guangdong",
+					"headCompany": "Y",
+					"registCityEnglish": "shenzhenshi",
+					"financeOrgFlag": null,
+					"relateCompanyName": null,
+					"legalName": "杭欣怡",
+					"legalPhone": "16543212211",
+					"legalCertificationNo": "144769198903051566",
+					"legalCertificationType": "CRET_ID",
+					"legalEmail": "houo32421414u@qq.com",
+					"legalTimePermanent": {
+						"status": "NO",
+						"start": "2024-10-10",
+						"end": "2094-10-10"
+					},
+					"legalNameEnglish": "ju",
+					"legalBirthDate": "1989-03-05",
+					"legalNameEnglishEnd": "minshenfenzheng"
+				},
+				"custProjectRelDO": {
+					"remark": "ACFLOW",
+					"projectId": "1904050837575725057",
+					"tenantCode": "beehive-scf.qhhrly.cn",
+					"productId": "1797564722686484482",
+					"showFlag": "Y"
+				},
+				"custPersonInfoDO": {
+					"id": "author_id",
+					"name": "author_name",
+					"phone": "author_phone",
+					"certificationNo": "author_card_no",
+					"certificationExpire": {
+						"status": "NO",
+						"start": "2024-10-10",
+						"end": "2094-10-10"
+					},
+					"certificationType": "CRET_ID",
+					"email": "author_email",
+					"custCompanyId": "cust_id",
+					"userType": "accountAdmin",
+					"enName": "ju",
+					"birthDate": "1989-03-05",
+					"enNameEnd": "minshenfenzheng",
+					"companyType": "SUPPLIER",
+					"operator": "客户经理",
+					"operatorId": "1176442320852168705",
+					"operatorRealname": "客户经理"
+				}
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f2mgaktp"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f2lra9nb"
+			},
+			"type": "HTTP",
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_agw_cert/saveOrUpdate",
+			"method": "post",
+			"formKey": "f2jj8qhk",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f03vlodo"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3cdsdfr"
+			},
+			"data": {
+				"custCompanyType": [
+					"SUPPLIER"
+				],
+				"needRegisterCa": "Y",
+				"identifyStyle": "INVITE_AGW",
+				"ext": null
+			},
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_project_rel_cust_company_info/cust_project_rel/view/cust_project_rel_select/saveOrUpdate",
+			"method": "post",
+			"formKey": "f0a0hrdu",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f1p67s94"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f00i55de"
+			},
+			"data": {
+				"remark": "ACFLOW",
+				"projectId": "1904050837575725057",
+				"tenantCode": "beehive-scf.qhhrly.cn",
+				"productId": "1797564722686484482",
+				"showFlag": "Y"
+			},
+			"scope": "cust_project_rel"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_agw_add_company/saveOrUpdate",
+			"method": "post",
+			"formKey": "f3kvg602",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f12i0n5d"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f23gm869"
+			},
+			"data": {
+				"name": "cust_name",
+				"custShortName": "造数供应",
+				"custEnglishName": "chanrongzaoshushengchengdeqiye20250429100834",
+				"bizCustType": "国有企业",
+				"custFormerName": null,
+				"certificationNo": "cust_cert_no",
+				"establishmentTime": "2024-12-19",
+				"timePermanent": {
+					"status": "NO",
+					"start": "2024-12-19",
+					"end": "2050-12-18"
+				},
+				"industryInvolved": "D0000",
+				"registeredAddress": "云南省丹市牧野太原街Y座637794",
+				"registProvinceCity": {
+					"province": "440000",
+					"provinceName": "广东",
+					"city": "440300",
+					"cityName": "深圳市"
+				},
+				"custEnglishShortName": "zaoshugongying",
+				"abroadCust": null,
+				"outsideOrg": null,
+				"businessStatus": "01",
+				"relateCompanyId": null,
+				"registProvinceCityEnglish": "guangdong",
+				"headCompany": "Y",
+				"registCityEnglish": "shenzhenshi",
+				"financeOrgFlag": null,
+				"relateCompanyName": null
+			},
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/view/cust_company_info_agw_add_legal/saveOrUpdate",
+			"method": "post",
+			"formKey": "f3nj45vi",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f0ln0oa0"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3j3buaq"
+			},
+			"data": {
+				"legalName": "杭欣怡",
+				"legalPhone": "16543212211",
+				"legalCertificationNo": "144769198903051566",
+				"legalCertificationType": "CRET_ID",
+				"legalEmail": "houo32421414u@qq.com",
+				"legalTimePermanent": {
+					"status": "NO",
+					"start": "2024-10-10",
+					"end": "2094-10-10"
+				},
+				"legalNameEnglish": "ju",
+				"legalBirthDate": "1989-03-05",
+				"legalNameEnglishEnd": "minshenfenzheng"
+			},
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/metadata/bo/data/cust_company_info/cust_id/ref/cust_company_info/cust_person_info/view/cust_person_info_custadd_op/saveOrUpdate",
+			"method": "post",
+			"formKey": "f3a36930",
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f2auhrmb"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f35nao9a"
+			},
+			"data": {
+				"id": "author_id",
+				"name": "author_name",
+				"phone": "author_phone",
+				"certificationNo": "author_card_no",
+				"certificationExpire": {
+					"status": "NO",
+					"start": "2024-10-10",
+					"end": "2094-10-10"
+				},
+				"certificationType": "CRET_ID",
+				"email": "author_email",
+				"custCompanyId": "cust_id",
+				"userType": "accountAdmin",
+				"enName": "ju",
+				"birthDate": "1989-03-05",
+				"enNameEnd": "minshenfenzheng",
+				"companyType": "SUPPLIER",
+				"operator": "客户经理",
+				"operatorId": "1176442320852168705",
+				"operatorRealname": "客户经理"
+			},
+			"scope": "cust_person_info"
+		},
+		{
+			"url": "/cust-web/custInfo/addRoleInfo",
+			"formKey": "f2jj8qhk",
+			"method": "post",
+			"data": {
+				"custCompanyType": [
+					"SUPPLIER"
+				],
+				"needRegisterCa": "Y",
+				"identifyStyle": "INVITE_AGW",
+				"ext": null
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f103tr89"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3qtotnq"
+			},
+			"type": "HTTP",
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/cust-web/custInfo/updateSelfPersonInfo",
+			"formKey": "f0suf47i",
+			"method": "post",
+			"data": {
+				"custPersonInfo": {
+					"id": "author_id",
+					"name": "author_name",
+					"phone": "author_phone",
+					"certificationNo": "author_card_no",
+					"certificationExpire": {
+						"status": "NO",
+						"start": "2024-10-10",
+						"end": "2094-10-10"
+					},
+					"certificationType": "CRET_ID",
+					"email": "author_email",
+					"custCompanyId": "cust_id",
+					"userType": "accountAdmin",
+					"enName": "ju",
+					"birthDate": "1989-03-05",
+					"enNameEnd": "minshenfenzheng",
+					"companyType": "SUPPLIER",
+					"operator": "客户经理",
+					"operatorId": "1176442320852168705",
+					"operatorRealname": "客户经理"
+				}
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f3d4nbnm"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3db1nva"
+			},
+			"type": "HTTP",
+			"scope": "cust_company_info"
+		},
+		{
+			"url": "/cust-web/custInfo/updateDbTenantCode",
+			"formKey": "f0a0hrdu",
+			"method": "post",
+			"data": {
+				"remark": "ACFLOW",
+				"projectId": "1904050837575725057",
+				"tenantCode": "beehive-scf.qhhrly.cn",
+				"productId": "1797564722686484482",
+				"showFlag": "Y"
+			},
+			"filters": [
+				{
+					"type": "JAVA",
+					"key": "f06ht7nd"
+				}
+			],
+			"condition": {
+				"expression": "true",
+				"type": "EL",
+				"key": "f3igo3tp"
+			},
+			"type": "HTTP",
+			"scope": "cust_project_rel"
+		}
+	],
+	"checksum": "0d81acdaee4c16cd207b8ebf39d40c28",
+	"viewEventsMergeItems": false,
+	"transaction": true,
+	"context": {
+		"businessId": "cust_id",
+		"scope": "cust_company_info",
+		"operate": "edit",
+		"formKey": "f3ti2jgt"
+	},
+	"workflowContext": {}
+}
